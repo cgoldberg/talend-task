@@ -37,7 +37,7 @@ dependencies = [
     # pin full runtime dependency tree
     "certifi==2026.11.20",
     "charset-normalizer==3.5.3",
-    "idna==3.20",
+    "idna==3.22",
     "markdown-it-py==4.3.0",
     "mdurl==0.1.2",
     "Pygments==2.21.0",
@@ -63,7 +63,7 @@ docs = [
     "pdoc==16.0.0",
 ]
 lint = [
-    "ruff==0.17.6",
+    "ruff==0.17.7",
 ]
 test = [
     "pytest==9.2.0",
