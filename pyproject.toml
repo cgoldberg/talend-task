@@ -38,13 +38,13 @@ dependencies = [
     "certifi==2026.11.20",
     "charset-normalizer==3.5.3",
     "idna==3.22",
-    "markdown-it-py==4.3.0",
+    "markdown-it-py==4.4.0",
     "mdurl==0.1.2",
-    "Pygments==2.21.0",
-    "python-dotenv==1.2.4",
+    "Pygments==2.21.1",
+    "python-dotenv==1.2.5",
     "requests==2.34.2",
     "rich==15.0.0",
-    "urllib3==2.8.0",
+    "urllib3==2.8.1",
 ]
 
 [project.scripts]
@@ -63,7 +63,7 @@ docs = [
     "pdoc==16.0.0",
 ]
 lint = [
-    "ruff==0.17.7",
+    "ruff==0.17.8",
 ]
 test = [
     "pytest==9.2.0",
