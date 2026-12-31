@@ -12,6 +12,7 @@ jobs:
 
   docs:
     name: Build and Publish API docs
+    if: github.repository == 'cgoldberg/talend-task'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
